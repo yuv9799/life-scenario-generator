@@ -1,0 +1,1001 @@
+ID,Dish,Diet,Spice,Best_With,Cuisine
+1,Margherita Pizza,Veg,Spicy,Alone,Indian
+2,Butter Chicken,Non-Veg,Mild,Friends,Italian
+3,Paneer Tikka,Veg,Mild,Family,Chinese
+4,Chicken Biryani,Non-Veg,Spicy,Date,Japanese
+5,Masala Dosa,Veg,Mild,Alone,Mexican
+6,Mutton Biryani,Non-Veg,Mild,Friends,American
+7,Idli,Veg,Spicy,Family,Thai
+8,Fish Curry,Non-Veg,Mild,Date,Mediterranean
+9,Vada,Veg,Mild,Alone,Indian
+10,Chicken Tikka,Non-Veg,Spicy,Friends,Italian
+11,Pav Bhaji,Veg,Mild,Family,Chinese
+12,Tandoori Chicken,Non-Veg,Mild,Date,Japanese
+13,Chole Bhature,Veg,Spicy,Alone,Mexican
+14,Chicken Shawarma,Non-Veg,Mild,Friends,American
+15,Rajma Chawal,Veg,Mild,Family,Thai
+16,Chicken Momos,Non-Veg,Spicy,Date,Mediterranean
+17,Dal Makhani,Veg,Mild,Alone,Indian
+18,Prawn Curry,Non-Veg,Mild,Friends,Italian
+19,Palak Paneer,Veg,Spicy,Family,Chinese
+20,Grilled Fish,Non-Veg,Mild,Date,Japanese
+21,Veg Biryani,Veg,Mild,Alone,Mexican
+22,Chicken Fried Rice,Non-Veg,Spicy,Friends,American
+23,Veg Pulao,Veg,Mild,Family,Thai
+24,Chicken Noodles,Non-Veg,Mild,Date,Mediterranean
+25,Aloo Paratha,Veg,Spicy,Alone,Indian
+26,Egg Curry,Non-Veg,Mild,Friends,Italian
+27,Paneer Butter Masala,Veg,Mild,Family,Chinese
+28,Omelette,Non-Veg,Spicy,Date,Japanese
+29,Mushroom Curry,Veg,Mild,Alone,Mexican
+30,Chicken Burger,Non-Veg,Mild,Friends,American
+31,Veg Fried Rice,Veg,Spicy,Family,Thai
+32,Beef Steak,Non-Veg,Mild,Date,Mediterranean
+33,Hakka Noodles,Veg,Mild,Alone,Indian
+34,Lamb Chops,Non-Veg,Spicy,Friends,Italian
+35,Spring Rolls,Veg,Mild,Family,Chinese
+36,BBQ Chicken,Non-Veg,Mild,Date,Japanese
+37,Manchurian,Veg,Spicy,Alone,Mexican
+38,Chicken Wings,Non-Veg,Mild,Friends,American
+39,Veg Momos,Veg,Mild,Family,Thai
+40,Pepper Chicken,Non-Veg,Spicy,Date,Mediterranean
+41,Samosa,Veg,Mild,Alone,Indian
+42,Chicken Alfredo,Non-Veg,Mild,Friends,Italian
+43,Kachori,Veg,Spicy,Family,Chinese
+44,Chicken Lasagna,Non-Veg,Mild,Date,Japanese
+45,Poha,Veg,Mild,Alone,Mexican
+46,Sushi,Non-Veg,Spicy,Friends,American
+47,Upma,Veg,Mild,Family,Thai
+48,Ramen,Non-Veg,Mild,Date,Mediterranean
+49,Khichdi,Veg,Spicy,Alone,Indian
+50,Tempura Shrimp,Non-Veg,Mild,Friends,Italian
+51,Pasta Alfredo,Veg,Mild,Family,Chinese
+52,Prawn Biryani,Non-Veg,Spicy,Date,Japanese
+53,Pasta Arrabbiata,Veg,Mild,Alone,Mexican
+54,Crab Curry,Non-Veg,Mild,Friends,American
+55,Mac and Cheese,Veg,Spicy,Family,Thai
+56,Fish and Chips,Non-Veg,Mild,Date,Mediterranean
+57,Caesar Salad,Veg,Mild,Alone,Indian
+58,Roast Chicken,Non-Veg,Spicy,Friends,Italian
+59,Greek Salad,Veg,Mild,Family,Chinese
+60,Chicken Kebab,Non-Veg,Mild,Date,Japanese
+61,Falafel,Veg,Spicy,Alone,Mexican
+62,Seekh Kebab,Non-Veg,Mild,Friends,American
+63,Hummus Platter,Veg,Mild,Family,Thai
+64,Keema Pav,Non-Veg,Spicy,Date,Mediterranean
+65,Bruschetta,Veg,Mild,Alone,Indian
+66,Chicken Sandwich,Non-Veg,Mild,Friends,Italian
+67,Garlic Bread,Veg,Spicy,Family,Chinese
+68,Turkey Sandwich,Non-Veg,Mild,Date,Japanese
+69,Risotto,Veg,Mild,Alone,Mexican
+70,Duck Confit,Non-Veg,Spicy,Friends,American
+71,Lasagna Veg,Veg,Mild,Family,Thai
+72,Salmon Steak,Non-Veg,Mild,Date,Mediterranean
+73,Stuffed Capsicum,Veg,Spicy,Alone,Indian
+74,Tuna Salad,Non-Veg,Mild,Friends,Italian
+75,Malai Kofta,Veg,Mild,Family,Chinese
+76,Shrimp Tacos,Non-Veg,Spicy,Date,Japanese
+77,Baingan Bharta,Veg,Mild,Alone,Mexican
+78,Chicken Tacos,Non-Veg,Mild,Friends,American
+79,Bhindi Masala,Veg,Spicy,Family,Thai
+80,Chicken Quesadilla,Non-Veg,Mild,Date,Mediterranean
+81,Mix Veg Curry,Veg,Mild,Alone,Indian
+82,Chicken Pizza,Non-Veg,Spicy,Friends,Italian
+83,Corn Chaat,Veg,Mild,Family,Chinese
+84,Pepperoni Pizza,Non-Veg,Mild,Date,Japanese
+85,Paneer Bhurji,Veg,Spicy,Alone,Mexican
+86,Hot Dog,Non-Veg,Mild,Friends,American
+87,Tandoori Broccoli,Veg,Mild,Family,Thai
+88,Bacon Burger,Non-Veg,Spicy,Date,Mediterranean
+89,Veg Burger,Veg,Mild,Alone,Indian
+90,Pork Ribs,Non-Veg,Mild,Friends,Italian
+91,Cheese Sandwich,Veg,Spicy,Family,Chinese
+92,Pork Dumplings,Non-Veg,Mild,Date,Japanese
+93,Veg Wrap,Veg,Mild,Alone,Mexican
+94,Seafood Paella,Non-Veg,Spicy,Friends,American
+95,Chocolate Cake,Veg,Mild,Family,Thai
+96,Chicken Caesar Salad,Non-Veg,Mild,Date,Mediterranean
+97,Brownie,Veg,Spicy,Alone,Indian
+98,Chicken Soup,Non-Veg,Mild,Friends,Italian
+99,Ice Cream Sundae,Veg,Mild,Family,Chinese
+100,Pho,Non-Veg,Spicy,Date,Japanese
+101,Margherita Pizza,Veg,Mild,Alone,Mexican
+102,Butter Chicken,Non-Veg,Mild,Friends,American
+103,Paneer Tikka,Veg,Spicy,Family,Thai
+104,Chicken Biryani,Non-Veg,Mild,Date,Mediterranean
+105,Masala Dosa,Veg,Mild,Alone,Indian
+106,Mutton Biryani,Non-Veg,Spicy,Friends,Italian
+107,Idli,Veg,Mild,Family,Chinese
+108,Fish Curry,Non-Veg,Mild,Date,Japanese
+109,Vada,Veg,Spicy,Alone,Mexican
+110,Chicken Tikka,Non-Veg,Mild,Friends,American
+111,Pav Bhaji,Veg,Mild,Family,Thai
+112,Tandoori Chicken,Non-Veg,Spicy,Date,Mediterranean
+113,Chole Bhature,Veg,Mild,Alone,Indian
+114,Chicken Shawarma,Non-Veg,Mild,Friends,Italian
+115,Rajma Chawal,Veg,Spicy,Family,Chinese
+116,Chicken Momos,Non-Veg,Mild,Date,Japanese
+117,Dal Makhani,Veg,Mild,Alone,Mexican
+118,Prawn Curry,Non-Veg,Spicy,Friends,American
+119,Palak Paneer,Veg,Mild,Family,Thai
+120,Grilled Fish,Non-Veg,Mild,Date,Mediterranean
+121,Veg Biryani,Veg,Spicy,Alone,Indian
+122,Chicken Fried Rice,Non-Veg,Mild,Friends,Italian
+123,Veg Pulao,Veg,Mild,Family,Chinese
+124,Chicken Noodles,Non-Veg,Spicy,Date,Japanese
+125,Aloo Paratha,Veg,Mild,Alone,Mexican
+126,Egg Curry,Non-Veg,Mild,Friends,American
+127,Paneer Butter Masala,Veg,Spicy,Family,Thai
+128,Omelette,Non-Veg,Mild,Date,Mediterranean
+129,Mushroom Curry,Veg,Mild,Alone,Indian
+130,Chicken Burger,Non-Veg,Spicy,Friends,Italian
+131,Veg Fried Rice,Veg,Mild,Family,Chinese
+132,Beef Steak,Non-Veg,Mild,Date,Japanese
+133,Hakka Noodles,Veg,Spicy,Alone,Mexican
+134,Lamb Chops,Non-Veg,Mild,Friends,American
+135,Spring Rolls,Veg,Mild,Family,Thai
+136,BBQ Chicken,Non-Veg,Spicy,Date,Mediterranean
+137,Manchurian,Veg,Mild,Alone,Indian
+138,Chicken Wings,Non-Veg,Mild,Friends,Italian
+139,Veg Momos,Veg,Spicy,Family,Chinese
+140,Pepper Chicken,Non-Veg,Mild,Date,Japanese
+141,Samosa,Veg,Mild,Alone,Mexican
+142,Chicken Alfredo,Non-Veg,Spicy,Friends,American
+143,Kachori,Veg,Mild,Family,Thai
+144,Chicken Lasagna,Non-Veg,Mild,Date,Mediterranean
+145,Poha,Veg,Spicy,Alone,Indian
+146,Sushi,Non-Veg,Mild,Friends,Italian
+147,Upma,Veg,Mild,Family,Chinese
+148,Ramen,Non-Veg,Spicy,Date,Japanese
+149,Khichdi,Veg,Mild,Alone,Mexican
+150,Tempura Shrimp,Non-Veg,Mild,Friends,American
+151,Pasta Alfredo,Veg,Spicy,Family,Thai
+152,Prawn Biryani,Non-Veg,Mild,Date,Mediterranean
+153,Pasta Arrabbiata,Veg,Mild,Alone,Indian
+154,Crab Curry,Non-Veg,Spicy,Friends,Italian
+155,Mac and Cheese,Veg,Mild,Family,Chinese
+156,Fish and Chips,Non-Veg,Mild,Date,Japanese
+157,Caesar Salad,Veg,Spicy,Alone,Mexican
+158,Roast Chicken,Non-Veg,Mild,Friends,American
+159,Greek Salad,Veg,Mild,Family,Thai
+160,Chicken Kebab,Non-Veg,Spicy,Date,Mediterranean
+161,Falafel,Veg,Mild,Alone,Indian
+162,Seekh Kebab,Non-Veg,Mild,Friends,Italian
+163,Hummus Platter,Veg,Spicy,Family,Chinese
+164,Keema Pav,Non-Veg,Mild,Date,Japanese
+165,Bruschetta,Veg,Mild,Alone,Mexican
+166,Chicken Sandwich,Non-Veg,Spicy,Friends,American
+167,Garlic Bread,Veg,Mild,Family,Thai
+168,Turkey Sandwich,Non-Veg,Mild,Date,Mediterranean
+169,Risotto,Veg,Spicy,Alone,Indian
+170,Duck Confit,Non-Veg,Mild,Friends,Italian
+171,Lasagna Veg,Veg,Mild,Family,Chinese
+172,Salmon Steak,Non-Veg,Spicy,Date,Japanese
+173,Stuffed Capsicum,Veg,Mild,Alone,Mexican
+174,Tuna Salad,Non-Veg,Mild,Friends,American
+175,Malai Kofta,Veg,Spicy,Family,Thai
+176,Shrimp Tacos,Non-Veg,Mild,Date,Mediterranean
+177,Baingan Bharta,Veg,Mild,Alone,Indian
+178,Chicken Tacos,Non-Veg,Spicy,Friends,Italian
+179,Bhindi Masala,Veg,Mild,Family,Chinese
+180,Chicken Quesadilla,Non-Veg,Mild,Date,Japanese
+181,Mix Veg Curry,Veg,Spicy,Alone,Mexican
+182,Chicken Pizza,Non-Veg,Mild,Friends,American
+183,Corn Chaat,Veg,Mild,Family,Thai
+184,Pepperoni Pizza,Non-Veg,Spicy,Date,Mediterranean
+185,Paneer Bhurji,Veg,Mild,Alone,Indian
+186,Hot Dog,Non-Veg,Mild,Friends,Italian
+187,Tandoori Broccoli,Veg,Spicy,Family,Chinese
+188,Bacon Burger,Non-Veg,Mild,Date,Japanese
+189,Veg Burger,Veg,Mild,Alone,Mexican
+190,Pork Ribs,Non-Veg,Spicy,Friends,American
+191,Cheese Sandwich,Veg,Mild,Family,Thai
+192,Pork Dumplings,Non-Veg,Mild,Date,Mediterranean
+193,Veg Wrap,Veg,Spicy,Alone,Indian
+194,Seafood Paella,Non-Veg,Mild,Friends,Italian
+195,Chocolate Cake,Veg,Mild,Family,Chinese
+196,Chicken Caesar Salad,Non-Veg,Spicy,Date,Japanese
+197,Brownie,Veg,Mild,Alone,Mexican
+198,Chicken Soup,Non-Veg,Mild,Friends,American
+199,Ice Cream Sundae,Veg,Spicy,Family,Thai
+200,Pho,Non-Veg,Mild,Date,Mediterranean
+201,Margherita Pizza,Veg,Mild,Alone,Indian
+202,Butter Chicken,Non-Veg,Spicy,Friends,Italian
+203,Paneer Tikka,Veg,Mild,Family,Chinese
+204,Chicken Biryani,Non-Veg,Mild,Date,Japanese
+205,Masala Dosa,Veg,Spicy,Alone,Mexican
+206,Mutton Biryani,Non-Veg,Mild,Friends,American
+207,Idli,Veg,Mild,Family,Thai
+208,Fish Curry,Non-Veg,Spicy,Date,Mediterranean
+209,Vada,Veg,Mild,Alone,Indian
+210,Chicken Tikka,Non-Veg,Mild,Friends,Italian
+211,Pav Bhaji,Veg,Spicy,Family,Chinese
+212,Tandoori Chicken,Non-Veg,Mild,Date,Japanese
+213,Chole Bhature,Veg,Mild,Alone,Mexican
+214,Chicken Shawarma,Non-Veg,Spicy,Friends,American
+215,Rajma Chawal,Veg,Mild,Family,Thai
+216,Chicken Momos,Non-Veg,Mild,Date,Mediterranean
+217,Dal Makhani,Veg,Spicy,Alone,Indian
+218,Prawn Curry,Non-Veg,Mild,Friends,Italian
+219,Palak Paneer,Veg,Mild,Family,Chinese
+220,Grilled Fish,Non-Veg,Spicy,Date,Japanese
+221,Veg Biryani,Veg,Mild,Alone,Mexican
+222,Chicken Fried Rice,Non-Veg,Mild,Friends,American
+223,Veg Pulao,Veg,Spicy,Family,Thai
+224,Chicken Noodles,Non-Veg,Mild,Date,Mediterranean
+225,Aloo Paratha,Veg,Mild,Alone,Indian
+226,Egg Curry,Non-Veg,Spicy,Friends,Italian
+227,Paneer Butter Masala,Veg,Mild,Family,Chinese
+228,Omelette,Non-Veg,Mild,Date,Japanese
+229,Mushroom Curry,Veg,Spicy,Alone,Mexican
+230,Chicken Burger,Non-Veg,Mild,Friends,American
+231,Veg Fried Rice,Veg,Mild,Family,Thai
+232,Beef Steak,Non-Veg,Spicy,Date,Mediterranean
+233,Hakka Noodles,Veg,Mild,Alone,Indian
+234,Lamb Chops,Non-Veg,Mild,Friends,Italian
+235,Spring Rolls,Veg,Spicy,Family,Chinese
+236,BBQ Chicken,Non-Veg,Mild,Date,Japanese
+237,Manchurian,Veg,Mild,Alone,Mexican
+238,Chicken Wings,Non-Veg,Spicy,Friends,American
+239,Veg Momos,Veg,Mild,Family,Thai
+240,Pepper Chicken,Non-Veg,Mild,Date,Mediterranean
+241,Samosa,Veg,Spicy,Alone,Indian
+242,Chicken Alfredo,Non-Veg,Mild,Friends,Italian
+243,Kachori,Veg,Mild,Family,Chinese
+244,Chicken Lasagna,Non-Veg,Spicy,Date,Japanese
+245,Poha,Veg,Mild,Alone,Mexican
+246,Sushi,Non-Veg,Mild,Friends,American
+247,Upma,Veg,Spicy,Family,Thai
+248,Ramen,Non-Veg,Mild,Date,Mediterranean
+249,Khichdi,Veg,Mild,Alone,Indian
+250,Tempura Shrimp,Non-Veg,Spicy,Friends,Italian
+251,Pasta Alfredo,Veg,Mild,Family,Chinese
+252,Prawn Biryani,Non-Veg,Mild,Date,Japanese
+253,Pasta Arrabbiata,Veg,Spicy,Alone,Mexican
+254,Crab Curry,Non-Veg,Mild,Friends,American
+255,Mac and Cheese,Veg,Mild,Family,Thai
+256,Fish and Chips,Non-Veg,Spicy,Date,Mediterranean
+257,Caesar Salad,Veg,Mild,Alone,Indian
+258,Roast Chicken,Non-Veg,Mild,Friends,Italian
+259,Greek Salad,Veg,Spicy,Family,Chinese
+260,Chicken Kebab,Non-Veg,Mild,Date,Japanese
+261,Falafel,Veg,Mild,Alone,Mexican
+262,Seekh Kebab,Non-Veg,Spicy,Friends,American
+263,Hummus Platter,Veg,Mild,Family,Thai
+264,Keema Pav,Non-Veg,Mild,Date,Mediterranean
+265,Bruschetta,Veg,Spicy,Alone,Indian
+266,Chicken Sandwich,Non-Veg,Mild,Friends,Italian
+267,Garlic Bread,Veg,Mild,Family,Chinese
+268,Turkey Sandwich,Non-Veg,Spicy,Date,Japanese
+269,Risotto,Veg,Mild,Alone,Mexican
+270,Duck Confit,Non-Veg,Mild,Friends,American
+271,Lasagna Veg,Veg,Spicy,Family,Thai
+272,Salmon Steak,Non-Veg,Mild,Date,Mediterranean
+273,Stuffed Capsicum,Veg,Mild,Alone,Indian
+274,Tuna Salad,Non-Veg,Spicy,Friends,Italian
+275,Malai Kofta,Veg,Mild,Family,Chinese
+276,Shrimp Tacos,Non-Veg,Mild,Date,Japanese
+277,Baingan Bharta,Veg,Spicy,Alone,Mexican
+278,Chicken Tacos,Non-Veg,Mild,Friends,American
+279,Bhindi Masala,Veg,Mild,Family,Thai
+280,Chicken Quesadilla,Non-Veg,Spicy,Date,Mediterranean
+281,Mix Veg Curry,Veg,Mild,Alone,Indian
+282,Chicken Pizza,Non-Veg,Mild,Friends,Italian
+283,Corn Chaat,Veg,Spicy,Family,Chinese
+284,Pepperoni Pizza,Non-Veg,Mild,Date,Japanese
+285,Paneer Bhurji,Veg,Mild,Alone,Mexican
+286,Hot Dog,Non-Veg,Spicy,Friends,American
+287,Tandoori Broccoli,Veg,Mild,Family,Thai
+288,Bacon Burger,Non-Veg,Mild,Date,Mediterranean
+289,Veg Burger,Veg,Spicy,Alone,Indian
+290,Pork Ribs,Non-Veg,Mild,Friends,Italian
+291,Cheese Sandwich,Veg,Mild,Family,Chinese
+292,Pork Dumplings,Non-Veg,Spicy,Date,Japanese
+293,Veg Wrap,Veg,Mild,Alone,Mexican
+294,Seafood Paella,Non-Veg,Mild,Friends,American
+295,Chocolate Cake,Veg,Spicy,Family,Thai
+296,Chicken Caesar Salad,Non-Veg,Mild,Date,Mediterranean
+297,Brownie,Veg,Mild,Alone,Indian
+298,Chicken Soup,Non-Veg,Spicy,Friends,Italian
+299,Ice Cream Sundae,Veg,Mild,Family,Chinese
+300,Pho,Non-Veg,Mild,Date,Japanese
+301,Margherita Pizza,Veg,Spicy,Alone,Mexican
+302,Butter Chicken,Non-Veg,Mild,Friends,American
+303,Paneer Tikka,Veg,Mild,Family,Thai
+304,Chicken Biryani,Non-Veg,Spicy,Date,Mediterranean
+305,Masala Dosa,Veg,Mild,Alone,Indian
+306,Mutton Biryani,Non-Veg,Mild,Friends,Italian
+307,Idli,Veg,Spicy,Family,Chinese
+308,Fish Curry,Non-Veg,Mild,Date,Japanese
+309,Vada,Veg,Mild,Alone,Mexican
+310,Chicken Tikka,Non-Veg,Spicy,Friends,American
+311,Pav Bhaji,Veg,Mild,Family,Thai
+312,Tandoori Chicken,Non-Veg,Mild,Date,Mediterranean
+313,Chole Bhature,Veg,Spicy,Alone,Indian
+314,Chicken Shawarma,Non-Veg,Mild,Friends,Italian
+315,Rajma Chawal,Veg,Mild,Family,Chinese
+316,Chicken Momos,Non-Veg,Spicy,Date,Japanese
+317,Dal Makhani,Veg,Mild,Alone,Mexican
+318,Prawn Curry,Non-Veg,Mild,Friends,American
+319,Palak Paneer,Veg,Spicy,Family,Thai
+320,Grilled Fish,Non-Veg,Mild,Date,Mediterranean
+321,Veg Biryani,Veg,Mild,Alone,Indian
+322,Chicken Fried Rice,Non-Veg,Spicy,Friends,Italian
+323,Veg Pulao,Veg,Mild,Family,Chinese
+324,Chicken Noodles,Non-Veg,Mild,Date,Japanese
+325,Aloo Paratha,Veg,Spicy,Alone,Mexican
+326,Egg Curry,Non-Veg,Mild,Friends,American
+327,Paneer Butter Masala,Veg,Mild,Family,Thai
+328,Omelette,Non-Veg,Spicy,Date,Mediterranean
+329,Mushroom Curry,Veg,Mild,Alone,Indian
+330,Chicken Burger,Non-Veg,Mild,Friends,Italian
+331,Veg Fried Rice,Veg,Spicy,Family,Chinese
+332,Beef Steak,Non-Veg,Mild,Date,Japanese
+333,Hakka Noodles,Veg,Mild,Alone,Mexican
+334,Lamb Chops,Non-Veg,Spicy,Friends,American
+335,Spring Rolls,Veg,Mild,Family,Thai
+336,BBQ Chicken,Non-Veg,Mild,Date,Mediterranean
+337,Manchurian,Veg,Spicy,Alone,Indian
+338,Chicken Wings,Non-Veg,Mild,Friends,Italian
+339,Veg Momos,Veg,Mild,Family,Chinese
+340,Pepper Chicken,Non-Veg,Spicy,Date,Japanese
+341,Samosa,Veg,Mild,Alone,Mexican
+342,Chicken Alfredo,Non-Veg,Mild,Friends,American
+343,Kachori,Veg,Spicy,Family,Thai
+344,Chicken Lasagna,Non-Veg,Mild,Date,Mediterranean
+345,Poha,Veg,Mild,Alone,Indian
+346,Sushi,Non-Veg,Spicy,Friends,Italian
+347,Upma,Veg,Mild,Family,Chinese
+348,Ramen,Non-Veg,Mild,Date,Japanese
+349,Khichdi,Veg,Spicy,Alone,Mexican
+350,Tempura Shrimp,Non-Veg,Mild,Friends,American
+351,Pasta Alfredo,Veg,Mild,Family,Thai
+352,Prawn Biryani,Non-Veg,Spicy,Date,Mediterranean
+353,Pasta Arrabbiata,Veg,Mild,Alone,Indian
+354,Crab Curry,Non-Veg,Mild,Friends,Italian
+355,Mac and Cheese,Veg,Spicy,Family,Chinese
+356,Fish and Chips,Non-Veg,Mild,Date,Japanese
+357,Caesar Salad,Veg,Mild,Alone,Mexican
+358,Roast Chicken,Non-Veg,Spicy,Friends,American
+359,Greek Salad,Veg,Mild,Family,Thai
+360,Chicken Kebab,Non-Veg,Mild,Date,Mediterranean
+361,Falafel,Veg,Spicy,Alone,Indian
+362,Seekh Kebab,Non-Veg,Mild,Friends,Italian
+363,Hummus Platter,Veg,Mild,Family,Chinese
+364,Keema Pav,Non-Veg,Spicy,Date,Japanese
+365,Bruschetta,Veg,Mild,Alone,Mexican
+366,Chicken Sandwich,Non-Veg,Mild,Friends,American
+367,Garlic Bread,Veg,Spicy,Family,Thai
+368,Turkey Sandwich,Non-Veg,Mild,Date,Mediterranean
+369,Risotto,Veg,Mild,Alone,Indian
+370,Duck Confit,Non-Veg,Spicy,Friends,Italian
+371,Lasagna Veg,Veg,Mild,Family,Chinese
+372,Salmon Steak,Non-Veg,Mild,Date,Japanese
+373,Stuffed Capsicum,Veg,Spicy,Alone,Mexican
+374,Tuna Salad,Non-Veg,Mild,Friends,American
+375,Malai Kofta,Veg,Mild,Family,Thai
+376,Shrimp Tacos,Non-Veg,Spicy,Date,Mediterranean
+377,Baingan Bharta,Veg,Mild,Alone,Indian
+378,Chicken Tacos,Non-Veg,Mild,Friends,Italian
+379,Bhindi Masala,Veg,Spicy,Family,Chinese
+380,Chicken Quesadilla,Non-Veg,Mild,Date,Japanese
+381,Mix Veg Curry,Veg,Mild,Alone,Mexican
+382,Chicken Pizza,Non-Veg,Spicy,Friends,American
+383,Corn Chaat,Veg,Mild,Family,Thai
+384,Pepperoni Pizza,Non-Veg,Mild,Date,Mediterranean
+385,Paneer Bhurji,Veg,Spicy,Alone,Indian
+386,Hot Dog,Non-Veg,Mild,Friends,Italian
+387,Tandoori Broccoli,Veg,Mild,Family,Chinese
+388,Bacon Burger,Non-Veg,Spicy,Date,Japanese
+389,Veg Burger,Veg,Mild,Alone,Mexican
+390,Pork Ribs,Non-Veg,Mild,Friends,American
+391,Cheese Sandwich,Veg,Spicy,Family,Thai
+392,Pork Dumplings,Non-Veg,Mild,Date,Mediterranean
+393,Veg Wrap,Veg,Mild,Alone,Indian
+394,Seafood Paella,Non-Veg,Spicy,Friends,Italian
+395,Chocolate Cake,Veg,Mild,Family,Chinese
+396,Chicken Caesar Salad,Non-Veg,Mild,Date,Japanese
+397,Brownie,Veg,Spicy,Alone,Mexican
+398,Chicken Soup,Non-Veg,Mild,Friends,American
+399,Ice Cream Sundae,Veg,Mild,Family,Thai
+400,Pho,Non-Veg,Spicy,Date,Mediterranean
+401,Margherita Pizza,Veg,Mild,Alone,Indian
+402,Butter Chicken,Non-Veg,Mild,Friends,Italian
+403,Paneer Tikka,Veg,Spicy,Family,Chinese
+404,Chicken Biryani,Non-Veg,Mild,Date,Japanese
+405,Masala Dosa,Veg,Mild,Alone,Mexican
+406,Mutton Biryani,Non-Veg,Spicy,Friends,American
+407,Idli,Veg,Mild,Family,Thai
+408,Fish Curry,Non-Veg,Mild,Date,Mediterranean
+409,Vada,Veg,Spicy,Alone,Indian
+410,Chicken Tikka,Non-Veg,Mild,Friends,Italian
+411,Pav Bhaji,Veg,Mild,Family,Chinese
+412,Tandoori Chicken,Non-Veg,Spicy,Date,Japanese
+413,Chole Bhature,Veg,Mild,Alone,Mexican
+414,Chicken Shawarma,Non-Veg,Mild,Friends,American
+415,Rajma Chawal,Veg,Spicy,Family,Thai
+416,Chicken Momos,Non-Veg,Mild,Date,Mediterranean
+417,Dal Makhani,Veg,Mild,Alone,Indian
+418,Prawn Curry,Non-Veg,Spicy,Friends,Italian
+419,Palak Paneer,Veg,Mild,Family,Chinese
+420,Grilled Fish,Non-Veg,Mild,Date,Japanese
+421,Veg Biryani,Veg,Spicy,Alone,Mexican
+422,Chicken Fried Rice,Non-Veg,Mild,Friends,American
+423,Veg Pulao,Veg,Mild,Family,Thai
+424,Chicken Noodles,Non-Veg,Spicy,Date,Mediterranean
+425,Aloo Paratha,Veg,Mild,Alone,Indian
+426,Egg Curry,Non-Veg,Mild,Friends,Italian
+427,Paneer Butter Masala,Veg,Spicy,Family,Chinese
+428,Omelette,Non-Veg,Mild,Date,Japanese
+429,Mushroom Curry,Veg,Mild,Alone,Mexican
+430,Chicken Burger,Non-Veg,Spicy,Friends,American
+431,Veg Fried Rice,Veg,Mild,Family,Thai
+432,Beef Steak,Non-Veg,Mild,Date,Mediterranean
+433,Hakka Noodles,Veg,Spicy,Alone,Indian
+434,Lamb Chops,Non-Veg,Mild,Friends,Italian
+435,Spring Rolls,Veg,Mild,Family,Chinese
+436,BBQ Chicken,Non-Veg,Spicy,Date,Japanese
+437,Manchurian,Veg,Mild,Alone,Mexican
+438,Chicken Wings,Non-Veg,Mild,Friends,American
+439,Veg Momos,Veg,Spicy,Family,Thai
+440,Pepper Chicken,Non-Veg,Mild,Date,Mediterranean
+441,Samosa,Veg,Mild,Alone,Indian
+442,Chicken Alfredo,Non-Veg,Spicy,Friends,Italian
+443,Kachori,Veg,Mild,Family,Chinese
+444,Chicken Lasagna,Non-Veg,Mild,Date,Japanese
+445,Poha,Veg,Spicy,Alone,Mexican
+446,Sushi,Non-Veg,Mild,Friends,American
+447,Upma,Veg,Mild,Family,Thai
+448,Ramen,Non-Veg,Spicy,Date,Mediterranean
+449,Khichdi,Veg,Mild,Alone,Indian
+450,Tempura Shrimp,Non-Veg,Mild,Friends,Italian
+451,Pasta Alfredo,Veg,Spicy,Family,Chinese
+452,Prawn Biryani,Non-Veg,Mild,Date,Japanese
+453,Pasta Arrabbiata,Veg,Mild,Alone,Mexican
+454,Crab Curry,Non-Veg,Spicy,Friends,American
+455,Mac and Cheese,Veg,Mild,Family,Thai
+456,Fish and Chips,Non-Veg,Mild,Date,Mediterranean
+457,Caesar Salad,Veg,Spicy,Alone,Indian
+458,Roast Chicken,Non-Veg,Mild,Friends,Italian
+459,Greek Salad,Veg,Mild,Family,Chinese
+460,Chicken Kebab,Non-Veg,Spicy,Date,Japanese
+461,Falafel,Veg,Mild,Alone,Mexican
+462,Seekh Kebab,Non-Veg,Mild,Friends,American
+463,Hummus Platter,Veg,Spicy,Family,Thai
+464,Keema Pav,Non-Veg,Mild,Date,Mediterranean
+465,Bruschetta,Veg,Mild,Alone,Indian
+466,Chicken Sandwich,Non-Veg,Spicy,Friends,Italian
+467,Garlic Bread,Veg,Mild,Family,Chinese
+468,Turkey Sandwich,Non-Veg,Mild,Date,Japanese
+469,Risotto,Veg,Spicy,Alone,Mexican
+470,Duck Confit,Non-Veg,Mild,Friends,American
+471,Lasagna Veg,Veg,Mild,Family,Thai
+472,Salmon Steak,Non-Veg,Spicy,Date,Mediterranean
+473,Stuffed Capsicum,Veg,Mild,Alone,Indian
+474,Tuna Salad,Non-Veg,Mild,Friends,Italian
+475,Malai Kofta,Veg,Spicy,Family,Chinese
+476,Shrimp Tacos,Non-Veg,Mild,Date,Japanese
+477,Baingan Bharta,Veg,Mild,Alone,Mexican
+478,Chicken Tacos,Non-Veg,Spicy,Friends,American
+479,Bhindi Masala,Veg,Mild,Family,Thai
+480,Chicken Quesadilla,Non-Veg,Mild,Date,Mediterranean
+481,Mix Veg Curry,Veg,Spicy,Alone,Indian
+482,Chicken Pizza,Non-Veg,Mild,Friends,Italian
+483,Corn Chaat,Veg,Mild,Family,Chinese
+484,Pepperoni Pizza,Non-Veg,Spicy,Date,Japanese
+485,Paneer Bhurji,Veg,Mild,Alone,Mexican
+486,Hot Dog,Non-Veg,Mild,Friends,American
+487,Tandoori Broccoli,Veg,Spicy,Family,Thai
+488,Bacon Burger,Non-Veg,Mild,Date,Mediterranean
+489,Veg Burger,Veg,Mild,Alone,Indian
+490,Pork Ribs,Non-Veg,Spicy,Friends,Italian
+491,Cheese Sandwich,Veg,Mild,Family,Chinese
+492,Pork Dumplings,Non-Veg,Mild,Date,Japanese
+493,Veg Wrap,Veg,Spicy,Alone,Mexican
+494,Seafood Paella,Non-Veg,Mild,Friends,American
+495,Chocolate Cake,Veg,Mild,Family,Thai
+496,Chicken Caesar Salad,Non-Veg,Spicy,Date,Mediterranean
+497,Brownie,Veg,Mild,Alone,Indian
+498,Chicken Soup,Non-Veg,Mild,Friends,Italian
+499,Ice Cream Sundae,Veg,Spicy,Family,Chinese
+500,Pho,Non-Veg,Mild,Date,Japanese
+501,Margherita Pizza,Veg,Mild,Alone,Mexican
+502,Butter Chicken,Non-Veg,Spicy,Friends,American
+503,Paneer Tikka,Veg,Mild,Family,Thai
+504,Chicken Biryani,Non-Veg,Mild,Date,Mediterranean
+505,Masala Dosa,Veg,Spicy,Alone,Indian
+506,Mutton Biryani,Non-Veg,Mild,Friends,Italian
+507,Idli,Veg,Mild,Family,Chinese
+508,Fish Curry,Non-Veg,Spicy,Date,Japanese
+509,Vada,Veg,Mild,Alone,Mexican
+510,Chicken Tikka,Non-Veg,Mild,Friends,American
+511,Pav Bhaji,Veg,Spicy,Family,Thai
+512,Tandoori Chicken,Non-Veg,Mild,Date,Mediterranean
+513,Chole Bhature,Veg,Mild,Alone,Indian
+514,Chicken Shawarma,Non-Veg,Spicy,Friends,Italian
+515,Rajma Chawal,Veg,Mild,Family,Chinese
+516,Chicken Momos,Non-Veg,Mild,Date,Japanese
+517,Dal Makhani,Veg,Spicy,Alone,Mexican
+518,Prawn Curry,Non-Veg,Mild,Friends,American
+519,Palak Paneer,Veg,Mild,Family,Thai
+520,Grilled Fish,Non-Veg,Spicy,Date,Mediterranean
+521,Veg Biryani,Veg,Mild,Alone,Indian
+522,Chicken Fried Rice,Non-Veg,Mild,Friends,Italian
+523,Veg Pulao,Veg,Spicy,Family,Chinese
+524,Chicken Noodles,Non-Veg,Mild,Date,Japanese
+525,Aloo Paratha,Veg,Mild,Alone,Mexican
+526,Egg Curry,Non-Veg,Spicy,Friends,American
+527,Paneer Butter Masala,Veg,Mild,Family,Thai
+528,Omelette,Non-Veg,Mild,Date,Mediterranean
+529,Mushroom Curry,Veg,Spicy,Alone,Indian
+530,Chicken Burger,Non-Veg,Mild,Friends,Italian
+531,Veg Fried Rice,Veg,Mild,Family,Chinese
+532,Beef Steak,Non-Veg,Spicy,Date,Japanese
+533,Hakka Noodles,Veg,Mild,Alone,Mexican
+534,Lamb Chops,Non-Veg,Mild,Friends,American
+535,Spring Rolls,Veg,Spicy,Family,Thai
+536,BBQ Chicken,Non-Veg,Mild,Date,Mediterranean
+537,Manchurian,Veg,Mild,Alone,Indian
+538,Chicken Wings,Non-Veg,Spicy,Friends,Italian
+539,Veg Momos,Veg,Mild,Family,Chinese
+540,Pepper Chicken,Non-Veg,Mild,Date,Japanese
+541,Samosa,Veg,Spicy,Alone,Mexican
+542,Chicken Alfredo,Non-Veg,Mild,Friends,American
+543,Kachori,Veg,Mild,Family,Thai
+544,Chicken Lasagna,Non-Veg,Spicy,Date,Mediterranean
+545,Poha,Veg,Mild,Alone,Indian
+546,Sushi,Non-Veg,Mild,Friends,Italian
+547,Upma,Veg,Spicy,Family,Chinese
+548,Ramen,Non-Veg,Mild,Date,Japanese
+549,Khichdi,Veg,Mild,Alone,Mexican
+550,Tempura Shrimp,Non-Veg,Spicy,Friends,American
+551,Pasta Alfredo,Veg,Mild,Family,Thai
+552,Prawn Biryani,Non-Veg,Mild,Date,Mediterranean
+553,Pasta Arrabbiata,Veg,Spicy,Alone,Indian
+554,Crab Curry,Non-Veg,Mild,Friends,Italian
+555,Mac and Cheese,Veg,Mild,Family,Chinese
+556,Fish and Chips,Non-Veg,Spicy,Date,Japanese
+557,Caesar Salad,Veg,Mild,Alone,Mexican
+558,Roast Chicken,Non-Veg,Mild,Friends,American
+559,Greek Salad,Veg,Spicy,Family,Thai
+560,Chicken Kebab,Non-Veg,Mild,Date,Mediterranean
+561,Falafel,Veg,Mild,Alone,Indian
+562,Seekh Kebab,Non-Veg,Spicy,Friends,Italian
+563,Hummus Platter,Veg,Mild,Family,Chinese
+564,Keema Pav,Non-Veg,Mild,Date,Japanese
+565,Bruschetta,Veg,Spicy,Alone,Mexican
+566,Chicken Sandwich,Non-Veg,Mild,Friends,American
+567,Garlic Bread,Veg,Mild,Family,Thai
+568,Turkey Sandwich,Non-Veg,Spicy,Date,Mediterranean
+569,Risotto,Veg,Mild,Alone,Indian
+570,Duck Confit,Non-Veg,Mild,Friends,Italian
+571,Lasagna Veg,Veg,Spicy,Family,Chinese
+572,Salmon Steak,Non-Veg,Mild,Date,Japanese
+573,Stuffed Capsicum,Veg,Mild,Alone,Mexican
+574,Tuna Salad,Non-Veg,Spicy,Friends,American
+575,Malai Kofta,Veg,Mild,Family,Thai
+576,Shrimp Tacos,Non-Veg,Mild,Date,Mediterranean
+577,Baingan Bharta,Veg,Spicy,Alone,Indian
+578,Chicken Tacos,Non-Veg,Mild,Friends,Italian
+579,Bhindi Masala,Veg,Mild,Family,Chinese
+580,Chicken Quesadilla,Non-Veg,Spicy,Date,Japanese
+581,Mix Veg Curry,Veg,Mild,Alone,Mexican
+582,Chicken Pizza,Non-Veg,Mild,Friends,American
+583,Corn Chaat,Veg,Spicy,Family,Thai
+584,Pepperoni Pizza,Non-Veg,Mild,Date,Mediterranean
+585,Paneer Bhurji,Veg,Mild,Alone,Indian
+586,Hot Dog,Non-Veg,Spicy,Friends,Italian
+587,Tandoori Broccoli,Veg,Mild,Family,Chinese
+588,Bacon Burger,Non-Veg,Mild,Date,Japanese
+589,Veg Burger,Veg,Spicy,Alone,Mexican
+590,Pork Ribs,Non-Veg,Mild,Friends,American
+591,Cheese Sandwich,Veg,Mild,Family,Thai
+592,Pork Dumplings,Non-Veg,Spicy,Date,Mediterranean
+593,Veg Wrap,Veg,Mild,Alone,Indian
+594,Seafood Paella,Non-Veg,Mild,Friends,Italian
+595,Chocolate Cake,Veg,Spicy,Family,Chinese
+596,Chicken Caesar Salad,Non-Veg,Mild,Date,Japanese
+597,Brownie,Veg,Mild,Alone,Mexican
+598,Chicken Soup,Non-Veg,Spicy,Friends,American
+599,Ice Cream Sundae,Veg,Mild,Family,Thai
+600,Pho,Non-Veg,Mild,Date,Mediterranean
+601,Margherita Pizza,Veg,Spicy,Alone,Indian
+602,Butter Chicken,Non-Veg,Mild,Friends,Italian
+603,Paneer Tikka,Veg,Mild,Family,Chinese
+604,Chicken Biryani,Non-Veg,Spicy,Date,Japanese
+605,Masala Dosa,Veg,Mild,Alone,Mexican
+606,Mutton Biryani,Non-Veg,Mild,Friends,American
+607,Idli,Veg,Spicy,Family,Thai
+608,Fish Curry,Non-Veg,Mild,Date,Mediterranean
+609,Vada,Veg,Mild,Alone,Indian
+610,Chicken Tikka,Non-Veg,Spicy,Friends,Italian
+611,Pav Bhaji,Veg,Mild,Family,Chinese
+612,Tandoori Chicken,Non-Veg,Mild,Date,Japanese
+613,Chole Bhature,Veg,Spicy,Alone,Mexican
+614,Chicken Shawarma,Non-Veg,Mild,Friends,American
+615,Rajma Chawal,Veg,Mild,Family,Thai
+616,Chicken Momos,Non-Veg,Spicy,Date,Mediterranean
+617,Dal Makhani,Veg,Mild,Alone,Indian
+618,Prawn Curry,Non-Veg,Mild,Friends,Italian
+619,Palak Paneer,Veg,Spicy,Family,Chinese
+620,Grilled Fish,Non-Veg,Mild,Date,Japanese
+621,Veg Biryani,Veg,Mild,Alone,Mexican
+622,Chicken Fried Rice,Non-Veg,Spicy,Friends,American
+623,Veg Pulao,Veg,Mild,Family,Thai
+624,Chicken Noodles,Non-Veg,Mild,Date,Mediterranean
+625,Aloo Paratha,Veg,Spicy,Alone,Indian
+626,Egg Curry,Non-Veg,Mild,Friends,Italian
+627,Paneer Butter Masala,Veg,Mild,Family,Chinese
+628,Omelette,Non-Veg,Spicy,Date,Japanese
+629,Mushroom Curry,Veg,Mild,Alone,Mexican
+630,Chicken Burger,Non-Veg,Mild,Friends,American
+631,Veg Fried Rice,Veg,Spicy,Family,Thai
+632,Beef Steak,Non-Veg,Mild,Date,Mediterranean
+633,Hakka Noodles,Veg,Mild,Alone,Indian
+634,Lamb Chops,Non-Veg,Spicy,Friends,Italian
+635,Spring Rolls,Veg,Mild,Family,Chinese
+636,BBQ Chicken,Non-Veg,Mild,Date,Japanese
+637,Manchurian,Veg,Spicy,Alone,Mexican
+638,Chicken Wings,Non-Veg,Mild,Friends,American
+639,Veg Momos,Veg,Mild,Family,Thai
+640,Pepper Chicken,Non-Veg,Spicy,Date,Mediterranean
+641,Samosa,Veg,Mild,Alone,Indian
+642,Chicken Alfredo,Non-Veg,Mild,Friends,Italian
+643,Kachori,Veg,Spicy,Family,Chinese
+644,Chicken Lasagna,Non-Veg,Mild,Date,Japanese
+645,Poha,Veg,Mild,Alone,Mexican
+646,Sushi,Non-Veg,Spicy,Friends,American
+647,Upma,Veg,Mild,Family,Thai
+648,Ramen,Non-Veg,Mild,Date,Mediterranean
+649,Khichdi,Veg,Spicy,Alone,Indian
+650,Tempura Shrimp,Non-Veg,Mild,Friends,Italian
+651,Pasta Alfredo,Veg,Mild,Family,Chinese
+652,Prawn Biryani,Non-Veg,Spicy,Date,Japanese
+653,Pasta Arrabbiata,Veg,Mild,Alone,Mexican
+654,Crab Curry,Non-Veg,Mild,Friends,American
+655,Mac and Cheese,Veg,Spicy,Family,Thai
+656,Fish and Chips,Non-Veg,Mild,Date,Mediterranean
+657,Caesar Salad,Veg,Mild,Alone,Indian
+658,Roast Chicken,Non-Veg,Spicy,Friends,Italian
+659,Greek Salad,Veg,Mild,Family,Chinese
+660,Chicken Kebab,Non-Veg,Mild,Date,Japanese
+661,Falafel,Veg,Spicy,Alone,Mexican
+662,Seekh Kebab,Non-Veg,Mild,Friends,American
+663,Hummus Platter,Veg,Mild,Family,Thai
+664,Keema Pav,Non-Veg,Spicy,Date,Mediterranean
+665,Bruschetta,Veg,Mild,Alone,Indian
+666,Chicken Sandwich,Non-Veg,Mild,Friends,Italian
+667,Garlic Bread,Veg,Spicy,Family,Chinese
+668,Turkey Sandwich,Non-Veg,Mild,Date,Japanese
+669,Risotto,Veg,Mild,Alone,Mexican
+670,Duck Confit,Non-Veg,Spicy,Friends,American
+671,Lasagna Veg,Veg,Mild,Family,Thai
+672,Salmon Steak,Non-Veg,Mild,Date,Mediterranean
+673,Stuffed Capsicum,Veg,Spicy,Alone,Indian
+674,Tuna Salad,Non-Veg,Mild,Friends,Italian
+675,Malai Kofta,Veg,Mild,Family,Chinese
+676,Shrimp Tacos,Non-Veg,Spicy,Date,Japanese
+677,Baingan Bharta,Veg,Mild,Alone,Mexican
+678,Chicken Tacos,Non-Veg,Mild,Friends,American
+679,Bhindi Masala,Veg,Spicy,Family,Thai
+680,Chicken Quesadilla,Non-Veg,Mild,Date,Mediterranean
+681,Mix Veg Curry,Veg,Mild,Alone,Indian
+682,Chicken Pizza,Non-Veg,Spicy,Friends,Italian
+683,Corn Chaat,Veg,Mild,Family,Chinese
+684,Pepperoni Pizza,Non-Veg,Mild,Date,Japanese
+685,Paneer Bhurji,Veg,Spicy,Alone,Mexican
+686,Hot Dog,Non-Veg,Mild,Friends,American
+687,Tandoori Broccoli,Veg,Mild,Family,Thai
+688,Bacon Burger,Non-Veg,Spicy,Date,Mediterranean
+689,Veg Burger,Veg,Mild,Alone,Indian
+690,Pork Ribs,Non-Veg,Mild,Friends,Italian
+691,Cheese Sandwich,Veg,Spicy,Family,Chinese
+692,Pork Dumplings,Non-Veg,Mild,Date,Japanese
+693,Veg Wrap,Veg,Mild,Alone,Mexican
+694,Seafood Paella,Non-Veg,Spicy,Friends,American
+695,Chocolate Cake,Veg,Mild,Family,Thai
+696,Chicken Caesar Salad,Non-Veg,Mild,Date,Mediterranean
+697,Brownie,Veg,Spicy,Alone,Indian
+698,Chicken Soup,Non-Veg,Mild,Friends,Italian
+699,Ice Cream Sundae,Veg,Mild,Family,Chinese
+700,Pho,Non-Veg,Spicy,Date,Japanese
+701,Margherita Pizza,Veg,Mild,Alone,Mexican
+702,Butter Chicken,Non-Veg,Mild,Friends,American
+703,Paneer Tikka,Veg,Spicy,Family,Thai
+704,Chicken Biryani,Non-Veg,Mild,Date,Mediterranean
+705,Masala Dosa,Veg,Mild,Alone,Indian
+706,Mutton Biryani,Non-Veg,Spicy,Friends,Italian
+707,Idli,Veg,Mild,Family,Chinese
+708,Fish Curry,Non-Veg,Mild,Date,Japanese
+709,Vada,Veg,Spicy,Alone,Mexican
+710,Chicken Tikka,Non-Veg,Mild,Friends,American
+711,Pav Bhaji,Veg,Mild,Family,Thai
+712,Tandoori Chicken,Non-Veg,Spicy,Date,Mediterranean
+713,Chole Bhature,Veg,Mild,Alone,Indian
+714,Chicken Shawarma,Non-Veg,Mild,Friends,Italian
+715,Rajma Chawal,Veg,Spicy,Family,Chinese
+716,Chicken Momos,Non-Veg,Mild,Date,Japanese
+717,Dal Makhani,Veg,Mild,Alone,Mexican
+718,Prawn Curry,Non-Veg,Spicy,Friends,American
+719,Palak Paneer,Veg,Mild,Family,Thai
+720,Grilled Fish,Non-Veg,Mild,Date,Mediterranean
+721,Veg Biryani,Veg,Spicy,Alone,Indian
+722,Chicken Fried Rice,Non-Veg,Mild,Friends,Italian
+723,Veg Pulao,Veg,Mild,Family,Chinese
+724,Chicken Noodles,Non-Veg,Spicy,Date,Japanese
+725,Aloo Paratha,Veg,Mild,Alone,Mexican
+726,Egg Curry,Non-Veg,Mild,Friends,American
+727,Paneer Butter Masala,Veg,Spicy,Family,Thai
+728,Omelette,Non-Veg,Mild,Date,Mediterranean
+729,Mushroom Curry,Veg,Mild,Alone,Indian
+730,Chicken Burger,Non-Veg,Spicy,Friends,Italian
+731,Veg Fried Rice,Veg,Mild,Family,Chinese
+732,Beef Steak,Non-Veg,Mild,Date,Japanese
+733,Hakka Noodles,Veg,Spicy,Alone,Mexican
+734,Lamb Chops,Non-Veg,Mild,Friends,American
+735,Spring Rolls,Veg,Mild,Family,Thai
+736,BBQ Chicken,Non-Veg,Spicy,Date,Mediterranean
+737,Manchurian,Veg,Mild,Alone,Indian
+738,Chicken Wings,Non-Veg,Mild,Friends,Italian
+739,Veg Momos,Veg,Spicy,Family,Chinese
+740,Pepper Chicken,Non-Veg,Mild,Date,Japanese
+741,Samosa,Veg,Mild,Alone,Mexican
+742,Chicken Alfredo,Non-Veg,Spicy,Friends,American
+743,Kachori,Veg,Mild,Family,Thai
+744,Chicken Lasagna,Non-Veg,Mild,Date,Mediterranean
+745,Poha,Veg,Spicy,Alone,Indian
+746,Sushi,Non-Veg,Mild,Friends,Italian
+747,Upma,Veg,Mild,Family,Chinese
+748,Ramen,Non-Veg,Spicy,Date,Japanese
+749,Khichdi,Veg,Mild,Alone,Mexican
+750,Tempura Shrimp,Non-Veg,Mild,Friends,American
+751,Pasta Alfredo,Veg,Spicy,Family,Thai
+752,Prawn Biryani,Non-Veg,Mild,Date,Mediterranean
+753,Pasta Arrabbiata,Veg,Mild,Alone,Indian
+754,Crab Curry,Non-Veg,Spicy,Friends,Italian
+755,Mac and Cheese,Veg,Mild,Family,Chinese
+756,Fish and Chips,Non-Veg,Mild,Date,Japanese
+757,Caesar Salad,Veg,Spicy,Alone,Mexican
+758,Roast Chicken,Non-Veg,Mild,Friends,American
+759,Greek Salad,Veg,Mild,Family,Thai
+760,Chicken Kebab,Non-Veg,Spicy,Date,Mediterranean
+761,Falafel,Veg,Mild,Alone,Indian
+762,Seekh Kebab,Non-Veg,Mild,Friends,Italian
+763,Hummus Platter,Veg,Spicy,Family,Chinese
+764,Keema Pav,Non-Veg,Mild,Date,Japanese
+765,Bruschetta,Veg,Mild,Alone,Mexican
+766,Chicken Sandwich,Non-Veg,Spicy,Friends,American
+767,Garlic Bread,Veg,Mild,Family,Thai
+768,Turkey Sandwich,Non-Veg,Mild,Date,Mediterranean
+769,Risotto,Veg,Spicy,Alone,Indian
+770,Duck Confit,Non-Veg,Mild,Friends,Italian
+771,Lasagna Veg,Veg,Mild,Family,Chinese
+772,Salmon Steak,Non-Veg,Spicy,Date,Japanese
+773,Stuffed Capsicum,Veg,Mild,Alone,Mexican
+774,Tuna Salad,Non-Veg,Mild,Friends,American
+775,Malai Kofta,Veg,Spicy,Family,Thai
+776,Shrimp Tacos,Non-Veg,Mild,Date,Mediterranean
+777,Baingan Bharta,Veg,Mild,Alone,Indian
+778,Chicken Tacos,Non-Veg,Spicy,Friends,Italian
+779,Bhindi Masala,Veg,Mild,Family,Chinese
+780,Chicken Quesadilla,Non-Veg,Mild,Date,Japanese
+781,Mix Veg Curry,Veg,Spicy,Alone,Mexican
+782,Chicken Pizza,Non-Veg,Mild,Friends,American
+783,Corn Chaat,Veg,Mild,Family,Thai
+784,Pepperoni Pizza,Non-Veg,Spicy,Date,Mediterranean
+785,Paneer Bhurji,Veg,Mild,Alone,Indian
+786,Hot Dog,Non-Veg,Mild,Friends,Italian
+787,Tandoori Broccoli,Veg,Spicy,Family,Chinese
+788,Bacon Burger,Non-Veg,Mild,Date,Japanese
+789,Veg Burger,Veg,Mild,Alone,Mexican
+790,Pork Ribs,Non-Veg,Spicy,Friends,American
+791,Cheese Sandwich,Veg,Mild,Family,Thai
+792,Pork Dumplings,Non-Veg,Mild,Date,Mediterranean
+793,Veg Wrap,Veg,Spicy,Alone,Indian
+794,Seafood Paella,Non-Veg,Mild,Friends,Italian
+795,Chocolate Cake,Veg,Mild,Family,Chinese
+796,Chicken Caesar Salad,Non-Veg,Spicy,Date,Japanese
+797,Brownie,Veg,Mild,Alone,Mexican
+798,Chicken Soup,Non-Veg,Mild,Friends,American
+799,Ice Cream Sundae,Veg,Spicy,Family,Thai
+800,Pho,Non-Veg,Mild,Date,Mediterranean
+801,Margherita Pizza,Veg,Mild,Alone,Indian
+802,Butter Chicken,Non-Veg,Spicy,Friends,Italian
+803,Paneer Tikka,Veg,Mild,Family,Chinese
+804,Chicken Biryani,Non-Veg,Mild,Date,Japanese
+805,Masala Dosa,Veg,Spicy,Alone,Mexican
+806,Mutton Biryani,Non-Veg,Mild,Friends,American
+807,Idli,Veg,Mild,Family,Thai
+808,Fish Curry,Non-Veg,Spicy,Date,Mediterranean
+809,Vada,Veg,Mild,Alone,Indian
+810,Chicken Tikka,Non-Veg,Mild,Friends,Italian
+811,Pav Bhaji,Veg,Spicy,Family,Chinese
+812,Tandoori Chicken,Non-Veg,Mild,Date,Japanese
+813,Chole Bhature,Veg,Mild,Alone,Mexican
+814,Chicken Shawarma,Non-Veg,Spicy,Friends,American
+815,Rajma Chawal,Veg,Mild,Family,Thai
+816,Chicken Momos,Non-Veg,Mild,Date,Mediterranean
+817,Dal Makhani,Veg,Spicy,Alone,Indian
+818,Prawn Curry,Non-Veg,Mild,Friends,Italian
+819,Palak Paneer,Veg,Mild,Family,Chinese
+820,Grilled Fish,Non-Veg,Spicy,Date,Japanese
+821,Veg Biryani,Veg,Mild,Alone,Mexican
+822,Chicken Fried Rice,Non-Veg,Mild,Friends,American
+823,Veg Pulao,Veg,Spicy,Family,Thai
+824,Chicken Noodles,Non-Veg,Mild,Date,Mediterranean
+825,Aloo Paratha,Veg,Mild,Alone,Indian
+826,Egg Curry,Non-Veg,Spicy,Friends,Italian
+827,Paneer Butter Masala,Veg,Mild,Family,Chinese
+828,Omelette,Non-Veg,Mild,Date,Japanese
+829,Mushroom Curry,Veg,Spicy,Alone,Mexican
+830,Chicken Burger,Non-Veg,Mild,Friends,American
+831,Veg Fried Rice,Veg,Mild,Family,Thai
+832,Beef Steak,Non-Veg,Spicy,Date,Mediterranean
+833,Hakka Noodles,Veg,Mild,Alone,Indian
+834,Lamb Chops,Non-Veg,Mild,Friends,Italian
+835,Spring Rolls,Veg,Spicy,Family,Chinese
+836,BBQ Chicken,Non-Veg,Mild,Date,Japanese
+837,Manchurian,Veg,Mild,Alone,Mexican
+838,Chicken Wings,Non-Veg,Spicy,Friends,American
+839,Veg Momos,Veg,Mild,Family,Thai
+840,Pepper Chicken,Non-Veg,Mild,Date,Mediterranean
+841,Samosa,Veg,Spicy,Alone,Indian
+842,Chicken Alfredo,Non-Veg,Mild,Friends,Italian
+843,Kachori,Veg,Mild,Family,Chinese
+844,Chicken Lasagna,Non-Veg,Spicy,Date,Japanese
+845,Poha,Veg,Mild,Alone,Mexican
+846,Sushi,Non-Veg,Mild,Friends,American
+847,Upma,Veg,Spicy,Family,Thai
+848,Ramen,Non-Veg,Mild,Date,Mediterranean
+849,Khichdi,Veg,Mild,Alone,Indian
+850,Tempura Shrimp,Non-Veg,Spicy,Friends,Italian
+851,Pasta Alfredo,Veg,Mild,Family,Chinese
+852,Prawn Biryani,Non-Veg,Mild,Date,Japanese
+853,Pasta Arrabbiata,Veg,Spicy,Alone,Mexican
+854,Crab Curry,Non-Veg,Mild,Friends,American
+855,Mac and Cheese,Veg,Mild,Family,Thai
+856,Fish and Chips,Non-Veg,Spicy,Date,Mediterranean
+857,Caesar Salad,Veg,Mild,Alone,Indian
+858,Roast Chicken,Non-Veg,Mild,Friends,Italian
+859,Greek Salad,Veg,Spicy,Family,Chinese
+860,Chicken Kebab,Non-Veg,Mild,Date,Japanese
+861,Falafel,Veg,Mild,Alone,Mexican
+862,Seekh Kebab,Non-Veg,Spicy,Friends,American
+863,Hummus Platter,Veg,Mild,Family,Thai
+864,Keema Pav,Non-Veg,Mild,Date,Mediterranean
+865,Bruschetta,Veg,Spicy,Alone,Indian
+866,Chicken Sandwich,Non-Veg,Mild,Friends,Italian
+867,Garlic Bread,Veg,Mild,Family,Chinese
+868,Turkey Sandwich,Non-Veg,Spicy,Date,Japanese
+869,Risotto,Veg,Mild,Alone,Mexican
+870,Duck Confit,Non-Veg,Mild,Friends,American
+871,Lasagna Veg,Veg,Spicy,Family,Thai
+872,Salmon Steak,Non-Veg,Mild,Date,Mediterranean
+873,Stuffed Capsicum,Veg,Mild,Alone,Indian
+874,Tuna Salad,Non-Veg,Spicy,Friends,Italian
+875,Malai Kofta,Veg,Mild,Family,Chinese
+876,Shrimp Tacos,Non-Veg,Mild,Date,Japanese
+877,Baingan Bharta,Veg,Spicy,Alone,Mexican
+878,Chicken Tacos,Non-Veg,Mild,Friends,American
+879,Bhindi Masala,Veg,Mild,Family,Thai
+880,Chicken Quesadilla,Non-Veg,Spicy,Date,Mediterranean
+881,Mix Veg Curry,Veg,Mild,Alone,Indian
+882,Chicken Pizza,Non-Veg,Mild,Friends,Italian
+883,Corn Chaat,Veg,Spicy,Family,Chinese
+884,Pepperoni Pizza,Non-Veg,Mild,Date,Japanese
+885,Paneer Bhurji,Veg,Mild,Alone,Mexican
+886,Hot Dog,Non-Veg,Spicy,Friends,American
+887,Tandoori Broccoli,Veg,Mild,Family,Thai
+888,Bacon Burger,Non-Veg,Mild,Date,Mediterranean
+889,Veg Burger,Veg,Spicy,Alone,Indian
+890,Pork Ribs,Non-Veg,Mild,Friends,Italian
+891,Cheese Sandwich,Veg,Mild,Family,Chinese
+892,Pork Dumplings,Non-Veg,Spicy,Date,Japanese
+893,Veg Wrap,Veg,Mild,Alone,Mexican
+894,Seafood Paella,Non-Veg,Mild,Friends,American
+895,Chocolate Cake,Veg,Spicy,Family,Thai
+896,Chicken Caesar Salad,Non-Veg,Mild,Date,Mediterranean
+897,Brownie,Veg,Mild,Alone,Indian
+898,Chicken Soup,Non-Veg,Spicy,Friends,Italian
+899,Ice Cream Sundae,Veg,Mild,Family,Chinese
+900,Pho,Non-Veg,Mild,Date,Japanese
+901,Margherita Pizza,Veg,Spicy,Alone,Mexican
+902,Butter Chicken,Non-Veg,Mild,Friends,American
+903,Paneer Tikka,Veg,Mild,Family,Thai
+904,Chicken Biryani,Non-Veg,Spicy,Date,Mediterranean
+905,Masala Dosa,Veg,Mild,Alone,Indian
+906,Mutton Biryani,Non-Veg,Mild,Friends,Italian
+907,Idli,Veg,Spicy,Family,Chinese
+908,Fish Curry,Non-Veg,Mild,Date,Japanese
+909,Vada,Veg,Mild,Alone,Mexican
+910,Chicken Tikka,Non-Veg,Spicy,Friends,American
+911,Pav Bhaji,Veg,Mild,Family,Thai
+912,Tandoori Chicken,Non-Veg,Mild,Date,Mediterranean
+913,Chole Bhature,Veg,Spicy,Alone,Indian
+914,Chicken Shawarma,Non-Veg,Mild,Friends,Italian
+915,Rajma Chawal,Veg,Mild,Family,Chinese
+916,Chicken Momos,Non-Veg,Spicy,Date,Japanese
+917,Dal Makhani,Veg,Mild,Alone,Mexican
+918,Prawn Curry,Non-Veg,Mild,Friends,American
+919,Palak Paneer,Veg,Spicy,Family,Thai
+920,Grilled Fish,Non-Veg,Mild,Date,Mediterranean
+921,Veg Biryani,Veg,Mild,Alone,Indian
+922,Chicken Fried Rice,Non-Veg,Spicy,Friends,Italian
+923,Veg Pulao,Veg,Mild,Family,Chinese
+924,Chicken Noodles,Non-Veg,Mild,Date,Japanese
+925,Aloo Paratha,Veg,Spicy,Alone,Mexican
+926,Egg Curry,Non-Veg,Mild,Friends,American
+927,Paneer Butter Masala,Veg,Mild,Family,Thai
+928,Omelette,Non-Veg,Spicy,Date,Mediterranean
+929,Mushroom Curry,Veg,Mild,Alone,Indian
+930,Chicken Burger,Non-Veg,Mild,Friends,Italian
+931,Veg Fried Rice,Veg,Spicy,Family,Chinese
+932,Beef Steak,Non-Veg,Mild,Date,Japanese
+933,Hakka Noodles,Veg,Mild,Alone,Mexican
+934,Lamb Chops,Non-Veg,Spicy,Friends,American
+935,Spring Rolls,Veg,Mild,Family,Thai
+936,BBQ Chicken,Non-Veg,Mild,Date,Mediterranean
+937,Manchurian,Veg,Spicy,Alone,Indian
+938,Chicken Wings,Non-Veg,Mild,Friends,Italian
+939,Veg Momos,Veg,Mild,Family,Chinese
+940,Pepper Chicken,Non-Veg,Spicy,Date,Japanese
+941,Samosa,Veg,Mild,Alone,Mexican
+942,Chicken Alfredo,Non-Veg,Mild,Friends,American
+943,Kachori,Veg,Spicy,Family,Thai
+944,Chicken Lasagna,Non-Veg,Mild,Date,Mediterranean
+945,Poha,Veg,Mild,Alone,Indian
+946,Sushi,Non-Veg,Spicy,Friends,Italian
+947,Upma,Veg,Mild,Family,Chinese
+948,Ramen,Non-Veg,Mild,Date,Japanese
+949,Khichdi,Veg,Spicy,Alone,Mexican
+950,Tempura Shrimp,Non-Veg,Mild,Friends,American
+951,Pasta Alfredo,Veg,Mild,Family,Thai
+952,Prawn Biryani,Non-Veg,Spicy,Date,Mediterranean
+953,Pasta Arrabbiata,Veg,Mild,Alone,Indian
+954,Crab Curry,Non-Veg,Mild,Friends,Italian
+955,Mac and Cheese,Veg,Spicy,Family,Chinese
+956,Fish and Chips,Non-Veg,Mild,Date,Japanese
+957,Caesar Salad,Veg,Mild,Alone,Mexican
+958,Roast Chicken,Non-Veg,Spicy,Friends,American
+959,Greek Salad,Veg,Mild,Family,Thai
+960,Chicken Kebab,Non-Veg,Mild,Date,Mediterranean
+961,Falafel,Veg,Spicy,Alone,Indian
+962,Seekh Kebab,Non-Veg,Mild,Friends,Italian
+963,Hummus Platter,Veg,Mild,Family,Chinese
+964,Keema Pav,Non-Veg,Spicy,Date,Japanese
+965,Bruschetta,Veg,Mild,Alone,Mexican
+966,Chicken Sandwich,Non-Veg,Mild,Friends,American
+967,Garlic Bread,Veg,Spicy,Family,Thai
+968,Turkey Sandwich,Non-Veg,Mild,Date,Mediterranean
+969,Risotto,Veg,Mild,Alone,Indian
+970,Duck Confit,Non-Veg,Spicy,Friends,Italian
+971,Lasagna Veg,Veg,Mild,Family,Chinese
+972,Salmon Steak,Non-Veg,Mild,Date,Japanese
+973,Stuffed Capsicum,Veg,Spicy,Alone,Mexican
+974,Tuna Salad,Non-Veg,Mild,Friends,American
+975,Malai Kofta,Veg,Mild,Family,Thai
+976,Shrimp Tacos,Non-Veg,Spicy,Date,Mediterranean
+977,Baingan Bharta,Veg,Mild,Alone,Indian
+978,Chicken Tacos,Non-Veg,Mild,Friends,Italian
+979,Bhindi Masala,Veg,Spicy,Family,Chinese
+980,Chicken Quesadilla,Non-Veg,Mild,Date,Japanese
+981,Mix Veg Curry,Veg,Mild,Alone,Mexican
+982,Chicken Pizza,Non-Veg,Spicy,Friends,American
+983,Corn Chaat,Veg,Mild,Family,Thai
+984,Pepperoni Pizza,Non-Veg,Mild,Date,Mediterranean
+985,Paneer Bhurji,Veg,Spicy,Alone,Indian
+986,Hot Dog,Non-Veg,Mild,Friends,Italian
+987,Tandoori Broccoli,Veg,Mild,Family,Chinese
+988,Bacon Burger,Non-Veg,Spicy,Date,Japanese
+989,Veg Burger,Veg,Mild,Alone,Mexican
+990,Pork Ribs,Non-Veg,Mild,Friends,American
+991,Cheese Sandwich,Veg,Spicy,Family,Thai
+992,Pork Dumplings,Non-Veg,Mild,Date,Mediterranean
+993,Veg Wrap,Veg,Mild,Alone,Indian
+994,Seafood Paella,Non-Veg,Spicy,Friends,Italian
+995,Chocolate Cake,Veg,Mild,Family,Chinese
+996,Chicken Caesar Salad,Non-Veg,Mild,Date,Japanese
+997,Brownie,Veg,Spicy,Alone,Mexican
+998,Chicken Soup,Non-Veg,Mild,Friends,American
+999,Ice Cream Sundae,Veg,Mild,Family,Thai
+1000,Pho,Non-Veg,Spicy,Date,Mediterranean
